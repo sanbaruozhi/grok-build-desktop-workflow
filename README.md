@@ -6,9 +6,9 @@ I adapted the open-source [Grok Desktop](https://github.com/wolfqing/GrokDesktop
 
 - Connected the official Grok Build CLI to Chrome and native macOS text editing from the desktop client.
 - Added a dedicated save path for TextEdit so overlapping save requests run one at a time.
-- Fixed desktop session replay so restarting the app keeps the previous task in context without repeating completed turns.
+- Fixed desktop session replay so restarting the app restores the previous conversation without displaying its messages twice.
 
-The [upstream client](https://github.com/wolfqing/GrokDesktop) provides the SwiftUI app and the original Agent Client Protocol integration. This repository documents my local workflow and includes a synthetic page for trying it.
+The [upstream client](https://github.com/wolfqing/GrokDesktop) provides the SwiftUI app and the original Agent Client Protocol integration. The [implementation excerpts](docs/implementation.md) show the TextEdit save guard and the session restoration changes. The sample page below uses fictional data.
 
 ## What worked in my local run
 
